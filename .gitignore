@@ -1,0 +1,22 @@
+# Dataset (supera el límite de 100 MB de GitHub; se descarga de Kaggle)
+creditcard.csv
+*.csv
+
+# Entorno virtual y caches de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Copias de seguridad de la base de MLflow
+*.db.bak
+mlflow_backup*.db
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

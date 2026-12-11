@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn>=1.5
+imbalanced-learn
+lightgbm
+xgboost
+mlflow>=3.0
+skops
+cloudpickle
+matplotlib
+seaborn
+plotly
+jupyterlab
+ipykernel
